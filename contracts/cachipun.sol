@@ -43,7 +43,7 @@ contract Cachipun {
         require(msg.value > 0, "Se requiere una apuesta.");         
         //Jugador 1         
         if(jugador1 == address(0)) {             
-            jugador1 == payable(msg.sender);             
+            jugador1 = payable(msg.sender);             
             commit1 = _commitHash;             
             montoApuesta = msg.value;         
         }         
@@ -106,7 +106,7 @@ contract Cachipun {
             revJugador1 = true;         
         }         
         //Jugador 2         
-        if(msg.sender == jugador2) {             
+        else if(msg.sender == jugador2) {             
             require(!revJugador2, "Movimiento ya revelado(Jugador 2)");             
             require(hash == commit2, "Revelacion no valida(Jugador 2");              
             movJugador2 = Accion(_accion);             
@@ -142,7 +142,7 @@ contract Cachipun {
         }         
         estadoJuego = EstadoJuego.Finalizacion;     
     }     
-    //Función auxiliar     
+    //Función auxiliar para testing
     function getHash(uint _accion, string memory _secreto) public pure returns(bytes32) {         
         return keccak256(abi.encodePacked(_accion, _secreto));     
     } 

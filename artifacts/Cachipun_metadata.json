@@ -224,7 +224,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"cachipun.sol": "Cachipun"
+			"contracts/cachipun.sol": "Cachipun"
 		},
 		"evmVersion": "osaka",
 		"libraries": {},
@@ -238,12 +238,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"cachipun.sol": {
-			"keccak256": "0x22762ba9626c69e1983f7693f051e31a528679c4a80d6445cf844c70b73648c9",
+		"contracts/cachipun.sol": {
+			"keccak256": "0xa408d2191c77e0d0a48dc109ceb9009de2173ddfd17123026a78495f88e6f96c",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://88d3b142ed9f08fb104f8eedc54ea28fb41aa04ea83de55da8f7a05fc58e3a5c",
-				"dweb:/ipfs/QmScw2e9mhiokkxxFwBzq3YnyexCau9tG53RMXZZ7JXzFd"
+				"bzz-raw://1501d782e2eb7306514a9da6b8d50927c532669b8c37ef381a3579af9f9f9c8e",
+				"dweb:/ipfs/Qma3xfpjcTs6QJ46GH2GpAG3XNFFqx3FcuY6PXhTsTgQTt"
 			]
 		}
 	},
